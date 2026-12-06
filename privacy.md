@@ -18,7 +18,7 @@ Mipie is a focus app: while you work, study, or focus on another task, the apps 
 **Online, as a backup** (with our provider, Supabase, on servers in Seoul, South Korea)
 - An account ID. Until you sign in, it is a random ID made by the app, with no name, email or phone number.
 - If you sign in with Apple or Google: the email address they share with us (with Apple you can choose to hide it, and Apple then gives us a private relay address) and which of the two you used. We use it only so your colony comes back when you sign in on a new phone.
-- A copy of your game progress (the same data listed above).
+- A copy of your game progress (the same data listed above), plus up to 48 earlier copies (at most one per hour of play), so a colony lost to a bug can be put back.
 - A record of each finished focus session (its ID, coins earned and end time), so a session can only pay out once.
 
 **Anonymous game events**
@@ -39,7 +39,7 @@ If you allow them, Mipie sends reminders on your phone (a session or break is ov
 Only to run the game: keep your progress, back it up so it isn't lost, let you sign in on another phone, make sure each focus session pays out once, and tune the game's numbers. It isn't sold or shared with anyone else, apart from the providers that run the service for us (Supabase for storage, and Apple or Google if you sign in with them).
 
 ## How long it's kept, and deleting it
-Your online backup is kept while you use Mipie. If you signed in, you can delete your account in the app (Settings → Delete account): this deletes your account, its saved colony and its session records straight away. You can also email us (below) and we'll remove it. Deleting the app removes everything stored on your phone. The anonymous game events can't be linked back to you, so they stay.
+Your online backup is kept while you use Mipie. If you signed in, you can delete your account in the app (Settings → Delete account): this deletes your account, its saved colony (and its earlier copies) and its session records straight away. If you signed in with Apple, Mipie also asks Apple to cancel Sign in with Apple for Mipie. You can also email us (below) and we'll remove it. Deleting the app removes everything stored on your phone. The anonymous game events can't be linked back to you, so they stay.
 
 ## Children
 Mipie is for people who want to focus on a task and isn't aimed at children under 13.
